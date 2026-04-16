@@ -1,0 +1,40 @@
+{
+  "appId": "com.test.tbmwrapper",
+  "appName": "ТБМ",
+  "webDir": "www",
+  "server": {
+    "url": "https://www.tbm.ru",
+    "cleartext": false,
+    "androidScheme": "https",
+    "hostname": "app.tbm.ru",
+    "allowNavigation": [
+      "www.tbm.ru",
+      "*.tbm.ru",
+      "tbm.ru",
+      "*.yandex.ru",
+      "*.sberbank.ru",
+      "*.tinkoff.ru"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "minWebViewVersion": 75
+  },
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": true,
+    "limitsNavigationsToAppBoundDomains": false,
+    "preferredContentMode": "mobile",
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#FFFFFF",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": true
+    }
+  }
+}
